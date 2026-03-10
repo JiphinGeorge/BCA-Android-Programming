@@ -1,0 +1,16 @@
+<resources>
+    <string name="single_string">Enthallaaaa Sugalleeeee</string>
+
+    <string-array name="string_array">
+        <item>First Item</item>
+        <item>Second Item</item>
+        <item>Third Item</item>
+    </string-array>
+
+
+    <plurals name="quantity_string">
+        <item quantity="one">You have %d message.</item>
+        <item quantity="other">You have %d messages.</item>
+    </plurals>
+
+</resources>
